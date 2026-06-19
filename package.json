@@ -1,0 +1,20 @@
+{
+  "name": "hr-app",
+  "version": "1.0.0",
+  "description": "Comprehensive HR Application for Job Postings, Applicant Tracking, Interviews, and Employee Management",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "build": "npm run build:client",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["HR", "ATS", "applicant-tracking", "interviews", "recruitment"],
+  "author": "Pramod",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
